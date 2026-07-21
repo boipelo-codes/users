@@ -64,7 +64,6 @@ const VerifyMePage = () => {
         }
       `}</style>
 
-      <Navbar />
 
       {/* ── HERO ── */}
       <header style={styles.heroSection}>

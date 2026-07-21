@@ -149,7 +149,6 @@ const JobotPage = () => {
         }
       `}</style>
 
-      <Navbar />
 
       {/* ── HERO ── */}
       <header style={styles.heroSection}>
